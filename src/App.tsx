@@ -318,9 +318,6 @@ export default function App() {
         </div>
         <main className="login-main">
           <div className="login-card">
-            <span className="badge neutral">
-              <ShieldCheck size={14} /> Demonstration workspace
-            </span>
             <h2>Welcome to Paw Patrol</h2>
             <p>Choose a demo account to enter the clinic workspace.</p>
             <form

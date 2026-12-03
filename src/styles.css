@@ -61,6 +61,10 @@ select:focus-visible,
   background: #e7dbc5;
   color: #023933;
 }
+input::placeholder {
+  color: #56675f;
+  opacity: 1;
+}
 input {
   caret-color: var(--accent);
 }
@@ -1123,12 +1127,6 @@ tbody tr:hover {
 .login-card {
   max-width: 490px;
   width: 100%;
-}
-.login-card > .badge {
-  font-size: 0.75rem;
-  background: #e7dbc5;
-  color: #3d6145;
-  padding: 7px 9px;
 }
 .login-card h2 {
   font-size: 1.875rem;
