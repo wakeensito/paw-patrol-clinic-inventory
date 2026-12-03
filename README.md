@@ -2,7 +2,7 @@
 
 FIU Capstone I prototype for the December 11, 2026 showcase. An office manager can inspect 28 fictional clinic supplies, record deliveries and consumption, export reorder needs, and review a transaction history. The demo is designed to run in under five minutes.
 
-- Repository: https://github.com/wakeensito/paw-patrol-clinic-inventory (private)
+- Repository: https://github.com/wakeensito/paw-patrol-clinic-inventory (public)
 - Website: https://wakeensito.github.io/paw-patrol-clinic-inventory/
 - Deployment verified on December 2, 2026: GitHub Actions deployed successfully; all four hosted Chromium browser tests passed in fresh isolated contexts. Lint, type checking, 19 unit tests and production build also pass.
 
@@ -70,9 +70,9 @@ Tests cover 35 → 25 → 75, CSV file content, reorder transitions, immutable u
 
 ## CI and GitHub Pages
 
-`.github/workflows/ci.yml` runs lint, typecheck, unit tests, production build and Chromium tests for pushes and pull requests. Only successful main-branch checks publish the build using the GitHub Pages artifact and deployment actions. Pages is configured to use **GitHub Actions** as its build source. The repository remains private; the demonstration website is public. No repository visibility change is required for the current account's Pages configuration.
+`.github/workflows/ci.yml` runs lint, typecheck, unit tests, production build and Chromium tests for pushes and pull requests. Only successful main-branch checks publish the build using the GitHub Pages artifact and deployment actions. Pages is configured to use **GitHub Actions** as its build source. The repository and demonstration website are public.
 
-If forking, configure Pages → Source → GitHub Actions, allow the `github-pages` environment, and adjust `VITE_BASE_PATH` when changing the repository name. GitHub Pages for a private repository requires an eligible GitHub plan. Do not make the repository public without the owner's authorization.
+If forking, configure Pages → Source → GitHub Actions, allow the `github-pages` environment, and adjust `VITE_BASE_PATH` when changing the repository name.
 
 ## Prototype limitations and Capstone II
 
