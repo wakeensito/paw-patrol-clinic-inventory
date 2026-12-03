@@ -1,0 +1,2 @@
+# Inventory workspace
+Mode: Operate. Code-led; visual direction pinned by the user's enterprise healthcare brief and beige / Polar Snow / Hunter Green palette. Main task: record and review stock. First viewport: Hunter Green rail, role identity, page title, summary strip, items needing attention, recent transactions. Signature: stock quantity and threshold shown together in a restrained stock gauge. No decorative imagery. All operations keyboard accessible. Responsive table scrolling preserves column relationships.
