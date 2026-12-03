@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T00:15:15.923575+00:00",
+  "title": "Design System: Paw Patrol",
+  "extensions": {
+    "colorMeta": {
+      "hunter-green": {
+        "role": "primary",
+        "displayName": "Hunter Green",
+        "tonalRamp": [
+          "oklch(15% 0.0207 183.33)",
+          "oklch(27% 0.0307 183.33)",
+          "oklch(39% 0.0407 183.33)",
+          "oklch(51% 0.0506 183.33)",
+          "oklch(63% 0.0473 183.33)",
+          "oklch(75% 0.0373 183.33)",
+          "oklch(87% 0.0274 183.33)",
+          "oklch(95% 0.0207 183.33)"
+        ]
+      },
+      "action-green": {
+        "role": "primary",
+        "displayName": "Action Green",
+        "tonalRamp": [
+          "oklch(15% 0.0266 175.50)",
+          "oklch(27% 0.0393 175.50)",
+          "oklch(39% 0.0521 175.50)",
+          "oklch(51% 0.0648 175.50)",
+          "oklch(63% 0.0606 175.50)",
+          "oklch(75% 0.0478 175.50)",
+          "oklch(87% 0.0351 175.50)",
+          "oklch(95% 0.0266 175.50)"
+        ]
+      },
+      "beige": {
+        "role": "neutral",
+        "displayName": "Beige",
+        "tonalRamp": [
+          "oklch(15% 0.0124 82.76)",
+          "oklch(27% 0.0183 82.76)",
+          "oklch(39% 0.0243 82.76)",
+          "oklch(51% 0.0302 82.76)",
+          "oklch(63% 0.0283 82.76)",
+          "oklch(75% 0.0223 82.76)",
+          "oklch(87% 0.0164 82.76)",
+          "oklch(95% 0.0124 82.76)"
+        ]
+      },
+      "polar-snow": {
+        "role": "neutral",
+        "displayName": "Polar Snow",
+        "tonalRamp": [
+          "oklch(15% 0.0006 145.56)",
+          "oklch(27% 0.0010 145.56)",
+          "oklch(39% 0.0013 145.56)",
+          "oklch(51% 0.0016 145.56)",
+          "oklch(63% 0.0015 145.56)",
+          "oklch(75% 0.0012 145.56)",
+          "oklch(87% 0.0009 145.56)",
+          "oklch(95% 0.0006 145.56)"
+        ]
+      },
+      "page": {
+        "role": "neutral",
+        "displayName": "Page",
+        "tonalRamp": [
+          "oklch(15% 0.0051 82.40)",
+          "oklch(27% 0.0075 82.40)",
+          "oklch(39% 0.0099 82.40)",
+          "oklch(51% 0.0123 82.40)",
+          "oklch(63% 0.0115 82.40)",
+          "oklch(75% 0.0091 82.40)",
+          "oklch(87% 0.0067 82.40)",
+          "oklch(95% 0.0051 82.40)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Text",
+        "tonalRamp": [
+          "oklch(15% 0.0178 173.29)",
+          "oklch(27% 0.0264 173.29)",
+          "oklch(39% 0.0349 173.29)",
+          "oklch(51% 0.0435 173.29)",
+          "oklch(63% 0.0407 173.29)",
+          "oklch(75% 0.0321 173.29)",
+          "oklch(87% 0.0235 173.29)",
+          "oklch(95% 0.0178 173.29)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0093 165.31)",
+          "oklch(27% 0.0138 165.31)",
+          "oklch(39% 0.0182 165.31)",
+          "oklch(51% 0.0227 165.31)",
+          "oklch(63% 0.0212 165.31)",
+          "oklch(75% 0.0167 165.31)",
+          "oklch(87% 0.0123 165.31)",
+          "oklch(95% 0.0093 165.31)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Border",
+        "tonalRamp": [
+          "oklch(15% 0.0052 111.29)",
+          "oklch(27% 0.0077 111.29)",
+          "oklch(39% 0.0102 111.29)",
+          "oklch(51% 0.0126 111.29)",
+          "oklch(63% 0.0118 111.29)",
+          "oklch(75% 0.0093 111.29)",
+          "oklch(87% 0.0068 111.29)",
+          "oklch(95% 0.0052 111.29)"
+        ]
+      },
+      "focus": {
+        "role": "semantic",
+        "displayName": "Focus",
+        "tonalRamp": [
+          "oklch(15% 0.0276 155.62)",
+          "oklch(27% 0.0409 155.62)",
+          "oklch(39% 0.0541 155.62)",
+          "oklch(51% 0.0674 155.62)",
+          "oklch(63% 0.0630 155.62)",
+          "oklch(75% 0.0497 155.62)",
+          "oklch(87% 0.0365 155.62)",
+          "oklch(95% 0.0276 155.62)"
+        ]
+      },
+      "nav-active": {
+        "role": "semantic",
+        "displayName": "Nav Active",
+        "tonalRamp": [
+          "oklch(15% 0.0228 166.41)",
+          "oklch(27% 0.0338 166.41)",
+          "oklch(39% 0.0447 166.41)",
+          "oklch(51% 0.0557 166.41)",
+          "oklch(63% 0.0520 166.41)",
+          "oklch(75% 0.0411 166.41)",
+          "oklch(87% 0.0301 166.41)",
+          "oklch(95% 0.0228 166.41)"
+        ]
+      },
+      "nav-hover": {
+        "role": "semantic",
+        "displayName": "Nav Hover",
+        "tonalRamp": [
+          "oklch(15% 0.0233 175.54)",
+          "oklch(27% 0.0345 175.54)",
+          "oklch(39% 0.0457 175.54)",
+          "oklch(51% 0.0568 175.54)",
+          "oklch(63% 0.0531 175.54)",
+          "oklch(75% 0.0419 175.54)",
+          "oklch(87% 0.0307 175.54)",
+          "oklch(95% 0.0233 175.54)"
+        ]
+      },
+      "button-hover": {
+        "role": "semantic",
+        "displayName": "Button Hover",
+        "tonalRamp": [
+          "oklch(15% 0.0042 118.03)",
+          "oklch(27% 0.0061 118.03)",
+          "oklch(39% 0.0081 118.03)",
+          "oklch(51% 0.0101 118.03)",
+          "oklch(63% 0.0095 118.03)",
+          "oklch(75% 0.0075 118.03)",
+          "oklch(87% 0.0055 118.03)",
+          "oklch(95% 0.0042 118.03)"
+        ]
+      },
+      "good-text": {
+        "role": "semantic",
+        "displayName": "Good Text",
+        "tonalRamp": [
+          "oklch(15% 0.0300 180.62)",
+          "oklch(27% 0.0444 180.62)",
+          "oklch(39% 0.0588 180.62)",
+          "oklch(51% 0.0733 180.62)",
+          "oklch(63% 0.0685 180.62)",
+          "oklch(75% 0.0540 180.62)",
+          "oklch(87% 0.0396 180.62)",
+          "oklch(95% 0.0300 180.62)"
+        ]
+      },
+      "good-bg": {
+        "role": "semantic",
+        "displayName": "Good Bg",
+        "tonalRamp": [
+          "oklch(15% 0.0065 137.03)",
+          "oklch(27% 0.0096 137.03)",
+          "oklch(39% 0.0127 137.03)",
+          "oklch(51% 0.0158 137.03)",
+          "oklch(63% 0.0148 137.03)",
+          "oklch(75% 0.0117 137.03)",
+          "oklch(87% 0.0086 137.03)",
+          "oklch(95% 0.0065 137.03)"
+        ]
+      },
+      "low-text": {
+        "role": "semantic",
+        "displayName": "Low Text",
+        "tonalRamp": [
+          "oklch(15% 0.0410 67.61)",
+          "oklch(27% 0.0607 67.61)",
+          "oklch(39% 0.0803 67.61)",
+          "oklch(51% 0.1000 67.61)",
+          "oklch(63% 0.0934 67.61)",
+          "oklch(75% 0.0738 67.61)",
+          "oklch(87% 0.0541 67.61)",
+          "oklch(95% 0.0410 67.61)"
+        ]
+      },
+      "low-bg": {
+        "role": "semantic",
+        "displayName": "Low Bg",
+        "tonalRamp": [
+          "oklch(15% 0.0140 86.17)",
+          "oklch(27% 0.0207 86.17)",
+          "oklch(39% 0.0274 86.17)",
+          "oklch(51% 0.0342 86.17)",
+          "oklch(63% 0.0319 86.17)",
+          "oklch(75% 0.0252 86.17)",
+          "oklch(87% 0.0185 86.17)",
+          "oklch(95% 0.0140 86.17)"
+        ]
+      },
+      "out-text": {
+        "role": "semantic",
+        "displayName": "Out Text",
+        "tonalRamp": [
+          "oklch(15% 0.0593 18.03)",
+          "oklch(27% 0.0878 18.03)",
+          "oklch(39% 0.1163 18.03)",
+          "oklch(51% 0.1448 18.03)",
+          "oklch(63% 0.1353 18.03)",
+          "oklch(75% 0.1068 18.03)",
+          "oklch(87% 0.0783 18.03)",
+          "oklch(95% 0.0593 18.03)"
+        ]
+      },
+      "out-bg": {
+        "role": "semantic",
+        "displayName": "Out Bg",
+        "tonalRamp": [
+          "oklch(15% 0.0085 7.17)",
+          "oklch(27% 0.0126 7.17)",
+          "oklch(39% 0.0166 7.17)",
+          "oklch(51% 0.0207 7.17)",
+          "oklch(63% 0.0194 7.17)",
+          "oklch(75% 0.0153 7.17)",
+          "oklch(87% 0.0112 7.17)",
+          "oklch(95% 0.0085 7.17)"
+        ]
+      },
+      "neutral-bg": {
+        "role": "semantic",
+        "displayName": "Neutral Bg",
+        "tonalRamp": [
+          "oklch(15% 0.0019 228.82)",
+          "oklch(27% 0.0029 228.82)",
+          "oklch(39% 0.0038 228.82)",
+          "oklch(51% 0.0047 228.82)",
+          "oklch(63% 0.0044 228.82)",
+          "oklch(75% 0.0035 228.82)",
+          "oklch(87% 0.0026 228.82)",
+          "oklch(95% 0.0019 228.82)"
+        ]
+      },
+      "danger-text": {
+        "role": "semantic",
+        "displayName": "Danger Text",
+        "tonalRamp": [
+          "oklch(15% 0.0582 19.50)",
+          "oklch(27% 0.0861 19.50)",
+          "oklch(39% 0.1140 19.50)",
+          "oklch(51% 0.1420 19.50)",
+          "oklch(63% 0.1327 19.50)",
+          "oklch(75% 0.1047 19.50)",
+          "oklch(87% 0.0768 19.50)",
+          "oklch(95% 0.0582 19.50)"
+        ]
+      },
+      "danger-bg": {
+        "role": "semantic",
+        "displayName": "Danger Bg",
+        "tonalRamp": [
+          "oklch(15% 0.0033 8.54)",
+          "oklch(27% 0.0049 8.54)",
+          "oklch(39% 0.0065 8.54)",
+          "oklch(51% 0.0081 8.54)",
+          "oklch(63% 0.0076 8.54)",
+          "oklch(75% 0.0060 8.54)",
+          "oklch(87% 0.0044 8.54)",
+          "oklch(95% 0.0033 8.54)"
+        ]
+      },
+      "danger-hover": {
+        "role": "semantic",
+        "displayName": "Danger Hover",
+        "tonalRamp": [
+          "oklch(15% 0.0093 8.16)",
+          "oklch(27% 0.0138 8.16)",
+          "oklch(39% 0.0183 8.16)",
+          "oklch(51% 0.0228 8.16)",
+          "oklch(63% 0.0213 8.16)",
+          "oklch(75% 0.0168 8.16)",
+          "oklch(87% 0.0123 8.16)",
+          "oklch(95% 0.0093 8.16)"
+        ]
+      },
+      "table-head": {
+        "role": "semantic",
+        "displayName": "Table Head",
+        "tonalRamp": [
+          "oklch(15% 0.0036 106.57)",
+          "oklch(27% 0.0053 106.57)",
+          "oklch(39% 0.0070 106.57)",
+          "oklch(51% 0.0087 106.57)",
+          "oklch(63% 0.0081 106.57)",
+          "oklch(75% 0.0064 106.57)",
+          "oklch(87% 0.0047 106.57)",
+          "oklch(95% 0.0036 106.57)"
+        ]
+      },
+      "table-hover": {
+        "role": "semantic",
+        "displayName": "Table Hover",
+        "tonalRamp": [
+          "oklch(15% 0.0031 121.63)",
+          "oklch(27% 0.0046 121.63)",
+          "oklch(39% 0.0062 121.63)",
+          "oklch(51% 0.0077 121.63)",
+          "oklch(63% 0.0072 121.63)",
+          "oklch(75% 0.0057 121.63)",
+          "oklch(87% 0.0041 121.63)",
+          "oklch(95% 0.0031 121.63)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Workspace Heading",
+        "purpose": "Page titles, scaled down on narrow viewports."
+      },
+      "body": {
+        "displayName": "Interface Sans",
+        "purpose": "Inherited interface stack; dense content uses smaller explicit sizes."
+      }
+    },
+    "shadows": [
+      {
+        "name": "toast",
+        "value": "0 8px 30px #02393322",
+        "purpose": "Transient stock feedback."
+      },
+      {
+        "name": "dialog",
+        "value": "0 20px 80px #02393344",
+        "purpose": "Destructive reset confirmation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-color",
+        "value": "background-color 0.18s ease, color 0.18s ease",
+        "purpose": "Button and link states."
+      },
+      {
+        "name": "gauge-width",
+        "value": "width 0.2s ease",
+        "purpose": "Stock gauge updates."
+      },
+      {
+        "name": "confirmation",
+        "value": "confirm 0.2s ease-out",
+        "purpose": "Toast enters from an 8px downward offset; reduced motion disables animation."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide-min",
+        "value": "1500px"
+      },
+      {
+        "name": "compact-desktop-max",
+        "value": "1200px"
+      },
+      {
+        "name": "stacked-max",
+        "value": "950px"
+      },
+      {
+        "name": "mobile-max",
+        "value": "700px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main stock action.",
+      "html": "<button class=\"ds-button-primary\">Update stock</button>",
+      "css": ".ds-button-primary{font-family:Inter,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;background:var(--accent, #17594b);color:#fdfefd;border:1px solid #17594b;border-radius:6px;padding:10px 16px;min-height:40px;font-size:0.8125rem;font-weight:550;cursor:pointer;transition:background-color .18s ease,color .18s ease}.ds-button-primary:hover{background:#023933}.ds-button-primary:focus-visible{outline:3px solid #548566;outline-offset:3px}.ds-button-primary:disabled{opacity:.5;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-button-primary{transition:none}}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Supporting action.",
+      "html": "<button class=\"ds-button-secondary\">Keep current data</button>",
+      "css": ".ds-button-secondary{font-family:Inter,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;background:#fdfefd;color:#254d3d;border:1px solid #cdd5c9;border-radius:6px;padding:10px 16px;min-height:40px;font-size:0.8125rem;font-weight:550;cursor:pointer;transition:background-color .18s ease,color .18s ease}.ds-button-secondary:hover{background:#eff1e9}.ds-button-secondary:focus-visible{outline:3px solid #548566;outline-offset:3px}.ds-button-secondary:disabled{opacity:.5;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-button-secondary{transition:none}}"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Destructive reset action.",
+      "html": "<button class=\"ds-button-danger\">Restore sample data</button>",
+      "css": ".ds-button-danger{font-family:Inter,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;background:#fff7f8;color:#a02c38;border:1px solid #e7bdc3;border-radius:6px;padding:10px 16px;min-height:40px;font-size:0.8125rem;font-weight:550;cursor:pointer;transition:background-color .18s ease,color .18s ease}.ds-button-danger:hover{background:#ffe9ec}.ds-button-danger:focus-visible{outline:3px solid #548566;outline-offset:3px}.ds-button-danger:disabled{opacity:.5;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-button-danger{transition:none}}"
+    },
+    {
+      "name": "Supply Search",
+      "kind": "input",
+      "description": "Inventory search wrapper with visible focus.",
+      "html": "<label class=\"ds-search\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.35-4.35\"/></svg><input aria-label=\"Search supplies\" placeholder=\"Search supplies or ID\u2026\"></label>",
+      "css": ".ds-search{font-family:Inter,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;display:flex;align-items:center;gap:9px;border:1px solid #ced5c9;border-radius:6px;padding:0 12px;color:#6d7e6c;background:#fdfefd}.ds-search input{font:inherit;font-size:.8125rem;padding:10px 0;border:0;background:none;outline:none;min-width:80px;caret-color:var(--accent,#17594b)}.ds-search:focus-within{outline:3px solid #548566;outline-offset:2px}.ds-search input::placeholder{color:#56675f;opacity:1}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-active",
+      "description": "Green rail navigation and current destination.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Demo navigation\"><a href=\"#dashboard\">Dashboard</a><a href=\"#inventory\" aria-current=\"page\">Inventory</a></nav>",
+      "css": ".ds-nav{font-family:Inter,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;background:var(--forest,#023933);padding:16px;display:flex;flex-direction:column;gap:7px}.ds-nav a{color:#cad9cf;text-decoration:none;border-radius:7px;padding:12px 14px;font-size:.875rem;transition:background-color .18s ease,color .18s ease}.ds-nav a:hover{background:#164d41;color:#fdfefd}.ds-nav a[aria-current]{background:#32604e;color:#fdfefd}.ds-nav a:focus-visible{outline:3px solid #548566;outline-offset:3px}"
+    },
+    {
+      "name": "Stock Status",
+      "kind": "chip",
+      "refersTo": "badge-low",
+      "description": "Explicit stock status with paired semantic colors.",
+      "html": "<span class=\"ds-badge\">Low stock</span>",
+      "css": ".ds-badge{font-family:Inter,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;display:inline-flex;background:#fff3d9;color:#8a5508;font-size:.6875rem;font-weight:550;border-radius:4px;padding:4px 7px;line-height:1.2;white-space:nowrap}"
+    },
+    {
+      "name": "Summary Card",
+      "kind": "card",
+      "description": "Flat stock metric with tabular figures.",
+      "html": "<section class=\"ds-summary\"><span>Total supplies</span><strong>28</strong><small>Across the demo clinic</small></section>",
+      "css": ".ds-summary{font-family:Inter,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;background:#fdfefd;border:1px solid var(--border,#dedfd5);border-radius:10px;padding:20px 22px;color:#193e34}.ds-summary span{font-size:.8125rem;color:var(--muted,#56675f)}.ds-summary strong{display:block;font-size:2rem;font-weight:650;margin:12px 0 5px;line-height:1.2;font-variant-numeric:tabular-nums}.ds-summary small{font-size:.75rem;color:var(--muted,#56675f)}"
+    },
+    {
+      "name": "Stock Gauge",
+      "kind": "custom",
+      "description": "Quantity and threshold marker remain available together.",
+      "html": "<div class=\"ds-stock\"><span>25 <small>boxes</small></span><div class=\"ds-gauge\"><i></i><b></b></div></div>",
+      "css": ".ds-stock{font-family:Inter,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;color:#193e34;font-variant-numeric:tabular-nums;font-size:.875rem}.ds-stock small{font-size:.75rem;color:var(--muted,#56675f)}.ds-gauge{height:4px;background:#e7e9df;max-width:90px;margin-top:7px;position:relative;border-radius:3px}.ds-gauge i{display:block;height:4px;width:33.33%;background:#cb8a30;border-radius:3px}.ds-gauge b{position:absolute;left:33.33%;top:-2px;height:8px;width:2px;background:#56675f}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Calm Clinic Desk",
+    "overview": "A quiet, practical workspace with a dark green navigation anchor, warm beige emphasis, and near-white working surfaces. The interface keeps supply names, quantities, thresholds, and actions readable at a clinic desk and during screen sharing.\n\nDensity comes from compact tables and restrained labels; clear spacing and tonal surfaces separate tasks. Rounded controls soften the utility interface without turning every element into a pill.",
+    "keyCharacteristics": [
+      "Dark navigation with light working surfaces",
+      "Compact tables with tabular stock quantities",
+      "Beige emphasis for reorder attention",
+      "Visible labels alongside stock status colors"
+    ],
+    "rules": [
+      {
+        "name": "The Labeled Status Rule",
+        "body": "Every stock color is accompanied by a readable status label or numeric quantity.",
+        "section": "colors"
+      },
+      {
+        "name": "The Flat Workspace Rule",
+        "body": "Keep working panels flat; reserve shadows for toast and dialog layers.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve Hunter Green navigation, Polar Snow working surfaces, and beige emphasis.",
+      "Do pair status colors with explicit stock labels and numeric quantities.",
+      "Do keep visible keyboard focus and horizontal table scrolling.",
+      "Do retain context by opening stock changes inline."
+    ],
+    "donts": [
+      "Don't use amber or red as decorative primary actions.",
+      "Don't replace table overflow with clipped quantity or action columns.",
+      "Don't add ambient shadows to every panel."
+    ]
+  }
+}

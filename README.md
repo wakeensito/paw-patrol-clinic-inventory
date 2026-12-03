@@ -4,14 +4,14 @@ FIU Capstone I prototype for the December 11, 2026 showcase. An office manager c
 
 - Repository: https://github.com/wakeensito/paw-patrol-clinic-inventory (private)
 - Website: https://wakeensito.github.io/paw-patrol-clinic-inventory/
-- Deployment verification: pending; see Actions for the current run. This line is updated after verification.
+- Deployment verified on December 2, 2026: GitHub Actions deployed successfully; all four hosted Chromium browser tests passed in fresh isolated contexts. Lint, type checking, 19 unit tests and production build also pass.
 
 ![Inventory overview](docs/screenshots/dashboard.png)
 ![Searchable inventory](docs/screenshots/inventory.png)
 
 ## Stack and structure
 
-React, TypeScript, Vite, Tailwind CSS, Lucide React; localStorage persistence; Vitest and Playwright tests; ESLint; GitHub Actions and GitHub Pages. Hash navigation supports direct links such as `#/reorder` on static hosting. No remote fonts or external application services are required at runtime.
+React, TypeScript, Vite, Tailwind CSS, Lucide React; localStorage persistence; Vitest and Playwright tests; ESLint; GitHub Actions and GitHub Pages. Hash navigation supports direct links such as `#/reorder` on static hosting. Palette: soft beige `#E7DBC5`, Polar Snow `#FDFEFD`, and Hunter Green `#023933`. No remote fonts or external application services are required at runtime.
 
 `src/domain.ts` owns seed data, stock validation, reorder calculation, serialization and simulated permissions. `src/App.tsx` contains screens and user interactions. `tests/` verifies domain behavior; `e2e/` verifies the browser showcase, permissions, filters, storage failures and responsive layouts. `DESIGN.md` records visual tokens.
 
